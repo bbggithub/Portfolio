@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bhagyashree Goudar | Portfolio</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: 'Poppins', sans-serif;
+      color: #fff;
+      background: linear-gradient(135deg, #6a11cb, #2575fc, #ff758c, #42e695);
+      background-size: 400% 400%;
+      animation: gradientBG 15s ease infinite;
+      line-height: 1.6;
+    }
+    @keyframes gradientBG {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+
+    /* Navbar */
+    nav {
+      position: sticky;
+      top: 0;
+      background: rgba(0,0,0,0.6);
+      backdrop-filter: blur(8px);
+      padding: 0.8rem 2rem;
+      display: flex;
+      justify-content: center;
+      gap: 1.5rem;
+      z-index: 1000;
+      border-radius: 0 0 12px 12px;
+    }
+    nav a {
+      color: #fff;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.95rem;
+      transition: color 0.3s;
+    }
+    nav a:hover { color: #ffd369; }
+
+    /* Sections */
+    section {
+      padding: 3rem 1.5rem;
+      max-width: 1000px;
+      margin: auto;
+      text-align: center;
+    }
+    section h2 {
+      font-size: 2rem;
+      margin-bottom: 1rem;
+      color: #ffd369;
+    }
+    section p {
+      font-size: 1rem;
+      margin: 0 auto 1.5rem auto;
+      max-width: 750px;
+    }
+
+    /* Hero */
+    .hero {
+      padding: 5rem 1.5rem 3rem;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+    .hero img {
+      width: 180px;
+      height: 180px;
+      object-fit: cover;
+      border-radius: 50%;
+      border: 4px solid #ffd369;
+      box-shadow: 0 6px 16px rgba(0,0,0,0.3);
+      margin-bottom: 1rem;
+    }
+    .hero h1 {
+      font-size: 2.5rem;
+      margin-bottom: 0.5rem;
+    }
+    .hero p {
+      font-size: 1.1rem;
+      opacity: 0.9;
+    }
+
+    /* Skills */
+    .skills-list {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+      gap: 1rem;
+      margin-top: 1.5rem;
+    }
+    .skill {
+      background: rgba(255,255,255,0.12);
+      padding: 0.8rem;
+      border-radius: 8px;
+      font-weight: bold;
+      font-size: 0.95rem;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+    }
+
+    /* Projects */
+    .projects {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 1.2rem;
+      margin-top: 1.5rem;
+    }
+    .project-card {
+      background: rgba(255,255,255,0.12);
+      padding: 1.2rem;
+      border-radius: 10px;
+      box-shadow: 0 3px 10px rgba(0,0,0,0.2);
+      transition: transform 0.3s;
+      font-size: 0.95rem;
+    }
+    .project-card:hover { transform: translateY(-6px); }
+    .project-card h3 {
+      margin-bottom: 0.4rem;
+      color: #ffd369;
+      font-size: 1.2rem;
+    }
+
+    /* Contact */
+    .contact a {
+      display: inline-block;
+      margin: 8px;
+      padding: 10px 20px;
+      background: #ffd369;
+      color: #000;
+      text-decoration: none;
+      border-radius: 6px;
+      font-weight: 600;
+      font-size: 0.95rem;
+      transition: background 0.3s;
+    }
+    .contact a:hover {
+      background: #ff9e53;
+      color: #fff;
+    }
+
+    /* Footer */
+    footer {
+      background: rgba(0,0,0,0.7);
+      text-align: center;
+      padding: 1rem;
+      font-size: 0.85rem;
+      margin-top: 1.5rem;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#projects">Projects</a>
+    <a href="#skills">Skills</a>
+    <a href="#experience">Experience</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <!-- Hero -->
+  <section id="home" class="hero">
+    <img src="bhagyaphoto.jpg" alt="Bhagyashree Photo">
+    <h1>Hi, I'm Bhagyashree 👋</h1>
+    <p>Graduate | Java Full Stack Developer | Problem Solver</p>
+  </section>
+
+  <!-- About -->
+  <section id="about">
+    <h2>About Me</h2>
+    <p>
+      I'm a passionate developer, recently graduated with a B.E in Information Science from 
+      Rajarajeshwari College of Engineering, Bengaluru.  
+      I enjoy creating full-stack applications, exploring Java technologies, 
+      and designing clean, user-friendly web solutions that solve real-world problems.
+    </p>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects">
+    <h2>Projects</h2>
+    <div class="projects">
+      <div class="project-card">
+        <h3>Clinic Management System</h3>
+        <p>
+          Built an online platform for patient appointments and doctor schedules using PHP, SQL, HTML, CSS, and JS.
+        </p>
+      </div>
+      <div class="project-card">
+        <h3>Player Management System</h3>
+        <p>
+          Developed with Java Servlets, JSP, and JPA (CRUD + MVC architecture), deployed on Apache Tomcat.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills -->
+  <section id="skills">
+    <h2>Skills</h2>
+    <div class="skills-list">
+      <div class="skill">Java</div>
+      <div class="skill">SQL</div>
+      <div class="skill">Spring Boot</div>
+      <div class="skill">Hibernate</div>
+      <div class="skill">HTML & CSS</div>
+      <div class="skill">JavaScript</div>
+      <div class="skill">Git & GitHub</div>
+      <div class="skill">Agile</div>
+    </div>
+  </section>
+
+  <!-- Experience -->
+  <section id="experience">
+    <h2>Experience</h2>
+    <p>
+      🌟 Front-End Intern (TIE, 2022) – Designed dynamic and responsive UIs. <br>
+      🌟 Web Development Intern (Code Soft, 2023) – Built interactive web pages. <br>
+      🌟 Java Full Stack Intern (Dhee Coding Lab, 2025) – Worked on scalable applications using Java, Spring Boot, and databases.
+    </p>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact">
+    <h2>Contact</h2>
+    <div class="contact">
+      <a href="mailto:bhagyagoudar5@gmail.com">📧 Email Me</a>
+      <a href="https://www.linkedin.com/in/bhagyashree-b-goudar-080973284?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app /" target="_blank">💼 LinkedIn</a>
+      <a href="https://github.com/bbggithub/" target="_blank">👩‍💻 GitHub</a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 Bhagyashree B Goudar | Crafted with ❤️ using HTML & CSS</p>
+  </footer>
+</body>
+</html>
